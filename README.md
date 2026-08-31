@@ -1,8 +1,12 @@
+
+
 # Representing Logic Gates using a Neural Network
 
 # How to use
 
 In the example below we've created a simple `Logic And` using our class
+
+The first column of `dataset` is a constant `1`, so the first value in `weights` corresponds to that constant input.
 
 ```python
 >>> from neurallogic import Neural
@@ -54,4 +58,3 @@ array([[0.],
        [1.]])
 >>> 
 ```
-
